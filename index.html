@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500&family=Noto+Serif+Malayalam:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#5a0f2a;--rose:#9a4a5c;--blush:#f8f1ec;--sand:#eadfd6;--gold:#b08a5a;--ink:#3b2a2f;
+  --serif:"Cormorant Garamond","Noto Serif Malayalam",Georgia,serif;--sans:"DM Sans","Noto Serif Malayalam",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--blush);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.7;overflow-x:hidden}
+section{position:relative;padding:4.5rem 1.5rem;text-align:center;max-width:30rem;margin:0 auto}
+.label{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--wine);line-height:1.1}
+h1{font-size:clamp(3rem,13vw,4.4rem)}
+h2{font-size:clamp(2.2rem,9vw,3rem)}
+em{font-style:italic;color:var(--gold)}
+.ml{font-family:"Noto Serif Malayalam",var(--serif);line-height:1.9}
+.soft{color:#7d6a6e}
+.div{display:flex;align-items:center;gap:.8rem;margin:1.6rem auto;max-width:15rem;color:var(--gold)}
+.div::before,.div::after{content:"";flex:1;height:1px;background:currentColor;opacity:.5}
+.div i{width:8px;height:8px;border:1px solid currentColor;transform:rotate(45deg)}
+.flower{position:absolute;width:46vw;max-width:210px;pointer-events:none;opacity:.9}
+.f1{right:-14%;top:30%}.f2{left:-16%;bottom:6%;transform:scaleX(-1) rotate(20deg)}
+.date{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1rem;margin:1.6rem 0 .5rem}
+.date b{font-family:var(--serif);font-weight:500;font-size:4.2rem;color:var(--wine);line-height:1}
+.date span{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;border-block:1px solid var(--sand);padding:.4rem 0}
+.btn{display:inline-flex;align-items:center;gap:2rem;margin-top:1.6rem;background:var(--wine);color:var(--blush);border:0;padding:.95rem 1.6rem;font:500 .9rem var(--sans);cursor:pointer;text-decoration:none}
+.btn.line{background:none;color:var(--wine);border:1px solid var(--wine);padding:.8rem 1.3rem}
+.btn:hover{background:var(--rose);color:var(--blush)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wine{max-width:none;background:var(--wine);color:var(--blush)}
+.wine h2{color:var(--blush)}.wine .label{color:#d9b98f}
+.cd{display:flex;justify-content:center;gap:.5rem;margin-top:1.8rem;font-family:var(--serif);font-size:clamp(2.4rem,11vw,3.4rem);line-height:1}
+.cd div{min-width:3.6rem}.cd small{display:block;font:500 .6rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#d9b98f;margin-top:.5rem}
+.cd .sep{min-width:0;opacity:.5}
+.card{border:1px solid var(--sand);background:rgba(255,255,255,.5);padding:2.2rem 1.4rem;margin-top:2rem}
+.card p{margin:.2rem 0}
+.quote{max-width:none;background:var(--sand)}
+.quote h2{font-size:clamp(1.8rem,8vw,2.4rem);max-width:20rem;margin:1.2rem auto}
+.map{display:block;margin-top:1.4rem;border:1px solid var(--sand);padding:1rem;color:var(--wine);text-decoration:none;font-weight:500;background:#fff8}
+#sound{position:fixed;right:.9rem;bottom:.9rem;z-index:9;display:flex;align-items:center;gap:.5rem;background:var(--blush);border:1px solid var(--sand);border-radius:999px;padding:.55rem .95rem;font:500 .75rem var(--sans);color:var(--wine);cursor:pointer}
+footer{padding:3rem 1.5rem 5rem;text-align:center;font-size:.8rem;color:#7d6a6e}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="fl" viewBox="0 0 200 200">
+  <g fill="#6b4a45"><path d="M20 120c30-50 80-60 120-40-20 40-70 60-120 40z"/><path d="M60 170c10-50 50-90 100-90-5 45-45 85-100 90z" fill="#7a5550"/></g>
+  <g fill="#8a2f4a"><circle cx="130" cy="70" r="34"/></g>
+  <g fill="#a8506a"><circle cx="112" cy="58" r="20"/><circle cx="146" cy="52" r="18"/><circle cx="148" cy="88" r="19"/><circle cx="116" cy="90" r="17"/></g>
+  <circle cx="130" cy="70" r="9" fill="#e7c9a1"/>
+ </symbol>
+</svg>
+
+<button id="sound" aria-pressed="false">♪ <span id="soundTxt">Sound off</span></button>
+
+<section id="hero">
+  <svg class="flower f1" aria-hidden="true"><use href="#fl"/></svg>
+  <p class="label">With the blessings of God</p>
+  <p class="ml" style="font-size:1.4rem;color:var(--wine);margin:.6rem 0">ഈശ്വരാനുഗ്രഹത്താൽ</p>
+  <p class="soft" style="margin-bottom:1.6rem">Together with our families, we invite you to celebrate the wedding of</p>
+  <h1 id="n1"></h1>
+  <p class="label" style="margin:.3rem 0">and</p>
+  <h1 id="n2"></h1>
+  <p class="soft" style="margin-top:1.2rem">Two hearts. One unforgettable day.</p>
+  <div class="div"><i></i></div>
+  <div class="date"><span id="wd"></span><b id="dd"></b><span id="tm"></span></div>
+  <p class="soft" id="mo"></p>
+  <p class="soft" id="vn" style="margin-top:.4rem"></p>
+  <button class="btn" id="go">You’re invited <span aria-hidden="true">→</span></button>
+</section>
+
+<section id="family">
+  <svg class="flower f2" aria-hidden="true"><use href="#fl"/></svg>
+  <p class="label">With love, from our family to yours</p>
+  <h2 style="margin-top:.8rem">A heartfelt invitation</h2>
+  <div class="div"><i></i></div>
+  <p class="ml">ഞങ്ങളുടെ വിവാഹത്തിൽ പങ്കെടുത്ത് അനുഗ്രഹിക്കണമെന്ന് സ്നേഹപൂർവ്വം ക്ഷണിക്കുന്നു.</p>
+  <p class="soft" style="margin:.6rem 0 2rem">We joyfully invite you to join us and bless our wedding.</p>
+  <h3 id="f1n" style="font-size:2.4rem"></h3>
+  <p style="margin-top:.4rem" id="f1p"></p>
+  <div class="div"><i></i></div>
+  <h3 id="f2n" style="font-size:2.4rem"></h3>
+  <p style="margin-top:.4rem" id="f2p"></p>
+  <p class="soft" style="font-family:var(--serif);font-style:italic;font-size:1.25rem;margin-top:2.2rem">Your presence is our greatest blessing.</p>
+</section>
+
+<section class="wine" id="count">
+  <p class="label">Every moment brings us closer</p>
+  <h2 id="cdTitle" style="margin-top:.7rem">Counting down to our day</h2>
+  <div class="cd" id="cd">
+    <div><span id="a">0</span><small>Days</small></div><div class="sep">:</div>
+    <div><span id="b">0</span><small>Hours</small></div><div class="sep">:</div>
+    <div><span id="c">0</span><small>Minutes</small></div><div class="sep">:</div>
+    <div><span id="d">0</span><small>Seconds</small></div>
+  </div>
+</section>
+
+<section id="day">
+  <p class="label">A day to remember</p>
+  <h2 style="margin-top:.7rem">The celebration</h2>
+  <p class="soft" style="margin-top:.6rem">An evening of joy, heartfelt prayers and beautiful memories.</p>
+  <div class="card">
+    <p class="label" id="cm"></p>
+    <p style="font-family:var(--serif);font-size:4.4rem;line-height:1;color:var(--rose)" id="cdd"></p>
+    <p class="soft" id="cwd"></p>
+    <div class="div"><i></i></div>
+    <h3 style="font-size:2rem">Wedding ceremony</h3>
+    <p id="ctm"></p><p id="cvn"></p>
+    <button class="btn line" id="cal">Add to your calendar</button>
+  </div>
+</section>
+
+<section class="quote">
+  <p class="label">Together is a beautiful place to be</p>
+  <h2 id="quote">“Edit your favourite blessing or verse here.”</h2>
+</section>
+
+<section id="venue">
+  <p class="label">We’ll see you here</p>
+  <h2 style="margin-top:.7rem">A place for beautiful memories</h2>
+  <h3 style="font-size:1.8rem;margin-top:1.4rem" id="vn2"></h3>
+  <p class="soft" id="va"></p>
+  <p class="ml" id="vml" style="margin-top:.4rem"></p>
+  <a class="map" id="map" target="_blank" rel="noopener">Open in Google Maps →</a>
+  <a class="btn line" id="rsvp" target="_blank" rel="noopener" style="margin-top:1rem">Let us know you’re coming</a>
+</section>
+
+<section style="padding-bottom:1rem">
+  <p class="label">With love and prayers</p>
+  <h2 style="margin-top:.7rem">We can’t wait to celebrate with you.</h2>
+  <div class="div"><i></i></div>
+  <p style="font-family:var(--serif);font-size:1.4rem;color:var(--wine)" id="fn"></p>
+</section>
+<footer>Two beginnings. One beautiful celebration.</footer>
+
+<audio id="bgm" loop preload="auto"></audio>
+
+<script>
+/* ===== EDIT ONLY THIS PART ===== */
+const C = {
+  name1: "Bride Name", name2: "Groom Name",
+  date: "2027-04-18T18:00:00+05:30",          // year-month-dayThour:minute (24h)
+  venue: "Venue Name", place: "Town, Kerala", venueMl: "വേദിയുടെ പേര്, സ്ഥലം",
+  mapsUrl: "https://maps.google.com/?q=venue+name",
+  whatsapp: "919999999999",                  // country code + number, no + or spaces
+  quote: "“And He placed between you affection and mercy.”",
+  family1: "Bride Name", parents1: "D/o Mr. Father Name & Mrs. Mother Name", home1: "House name, Place",
+  family2: "Groom Name", parents2: "S/o Mr. Father Name & Mrs. Mother Name", home2: "House name, Place",
+  music: "music.mp3"                          // your song file, same folder (optional)
+};
+/* =============================== */
+const $ = id => document.getElementById(id);
+const t = (id, v) => { $(id).textContent = v; };
+const w = new Date(C.date);
+const O = {timeZone:"Asia/Kolkata"};
+const fmt = o => w.toLocaleDateString("en-IN", {...O, ...o});
+t("n1", C.name1); t("n2", C.name2);
+t("wd", fmt({weekday:"long"})); t("dd", fmt({day:"numeric"}));
+t("tm", w.toLocaleTimeString("en-IN", {...O, hour:"numeric", minute:"2-digit"}).toUpperCase());
+t("mo", fmt({month:"long", year:"numeric"})); t("vn", C.venue + " · " + C.place);
+t("f1n", C.family1); t("f1p", C.parents1 + " · " + C.home1);
+t("f2n", C.family2); t("f2p", C.parents2 + " · " + C.home2);
+t("cm", fmt({month:"long"})); t("cdd", fmt({day:"numeric"})); t("cwd", fmt({weekday:"long", year:"numeric"}));
+t("ctm", w.toLocaleTimeString("en-IN", {...O, hour:"numeric", minute:"2-digit"}) + " onwards");
+t("cvn", C.venue + ", " + C.place);
+t("vn2", C.venue); t("va", C.place + " · " + fmt({day:"numeric", month:"long", year:"numeric"}));
+t("vml", C.venueMl); t("quote", C.quote); t("fn", C.name1 + " & " + C.name2);
+$("map").href = C.mapsUrl;
+$("rsvp").href = "https://wa.me/" + C.whatsapp + "?text=" + encodeURIComponent("Assalamu alaikum / Namaskaram! I will attend the wedding of " + C.name1 + " & " + C.name2 + ".");
+document.title = C.name1 + " & " + C.name2 + " · Wedding Invitation";
+
+function tick(){
+  const s = Math.floor((w - Date.now())/1000);
+  if (s <= 0) { t("cdTitle","The celebration is here"); ["a","b","c","d"].forEach(i => t(i,"00")); return; }
+  const p = n => String(n).padStart(2,"0");
+  t("a", p(Math.floor(s/86400))); t("b", p(Math.floor(s%86400/3600)));
+  t("c", p(Math.floor(s%3600/60))); t("d", p(s%60));
+}
+tick(); setInterval(tick, 1000);
+
+$("cal").addEventListener("click", () => {
+  const z = d => d.toISOString().replace(/[-:]|\.\d{3}/g, "");
+  const end = new Date(+w + 4*3600e3);
+  const ics = ["BEGIN:VCALENDAR","VERSION:2.0","BEGIN:VEVENT","DTSTART:"+z(w),"DTEND:"+z(end),
+    "SUMMARY:Wedding of "+C.name1+" & "+C.name2,"LOCATION:"+C.venue+", "+C.place,"END:VEVENT","END:VCALENDAR"].join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([ics], {type:"text/calendar"}));
+  a.download = "wedding.ics"; a.click();
+});
+
+/* ---- Music: your music.mp3 if present, otherwise a built-in soft melody ---- */
+const audio = $("bgm"); audio.src = C.music;
+function makeSynth(){
+  const ctx = new (window.AudioContext || window.webkitAudioContext)();
+  const out = ctx.createGain(); out.gain.value = .22; out.connect(ctx.destination);
+  const F = {C4:261.63,D4:293.66,E4:329.63,G4:392,A4:440,C5:523.25,D5:587.33};
+  const tune = ("E4 G4 A4 G4 E4 D4 C4 D4 E4 G4 A4 C5 A4 G4 E4 G4 A4 C5 D5 C5 A4 G4 E4 D4 C4 D4 E4 D4 C4 - - -").split(" ");
+  const beat = .55;
+  const osc = (type, f, g0) => { const o = ctx.createOscillator(), g = ctx.createGain(); o.type = type; o.frequency.value = f; o.connect(g); g.connect(out); return [o, g]; };
+  [130.81, 196].forEach(f => { const [o, g] = osc("sine", f); g.gain.value = .12; o.start(); });
+  let i = 0, next = ctx.currentTime + .2;
+  setInterval(() => {
+    if (ctx.state !== "running") return;
+    while (next < ctx.currentTime + 1) {
+      const n = tune[i++ % tune.length];
+      if (n !== "-") { const [o, g] = osc("triangle", F[n]);
+        g.gain.setValueAtTime(.0001, next); g.gain.exponentialRampToValueAtTime(.5, next + .03);
+        g.gain.exponentialRampToValueAtTime(.0001, next + beat*1.6); o.start(next); o.stop(next + beat*1.6 + .05); }
+      next += beat;
+    }
+  }, 250);
+  return ctx;
+}
+let synth = null, useSynth = false, on = false;
+function show(){ t("soundTxt", on ? "Sound on" : "Sound off"); $("sound").setAttribute("aria-pressed", String(on)); }
+function play(){ on = true; show();
+  if (useSynth) { synth = synth || makeSynth(); synth.resume(); return; }
+  audio.play().catch(e => { if (e && e.name === "NotSupportedError") { useSynth = true; if (on) play(); } });
+}
+function pause(){ on = false; show(); if (useSynth && synth) synth.suspend(); else audio.pause(); }
+audio.addEventListener("error", () => { useSynth = true; if (on) play(); });
+$("sound").addEventListener("click", () => on ? pause() : play());
+$("go").addEventListener("click", () => { if (!on) play(); $("family").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth"}); });
+</script>
+</body>
+</html>
